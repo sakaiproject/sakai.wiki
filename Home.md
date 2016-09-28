@@ -1,4 +1,4 @@
-Welcome to the sakai wiki!  
+Welcome to the sakai wiki!  This is a Work IN PROGRESS. Please see our [Confluence wiki](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Release+Notes) for information on Sakai. 
 
 [Get Started](https://github.com/unicorn.png)  
 How to quickly start with Sakai
