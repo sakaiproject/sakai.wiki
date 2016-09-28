@@ -3,7 +3,7 @@
 | Sakai Installation Guide | Building Tools | More about LTI | [Release Notes](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Release+Notes) |
  
   
-| First Header  | Second Header |
+| Building Sakai  | Release Notes |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| [Sakai Installation Guide](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Install+Guides)  | [Release Notes](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Release+Notes)  |
 | Content Cell  | Content Cell  |
