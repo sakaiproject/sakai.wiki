@@ -25,7 +25,7 @@ Sakai's "IRC" channel of sorts. Many Apereo and Sakai groups meet here for infor
 [Complete list of all Sakai-related Apereo communication channels]  (https://confluence.sakaiproject.org/display/PMC/Sakai+email+lists)
 Sakai has many different sub-groups and is part of Apereo (see below).
 
-Technical Documentation  
+[Technical Documentation](https://github.com/sakaiproject/sakai/wiki/Technical-documentation)   
 Being moved from Confluence (our current wiki) to Github.
 
 [Contrib Projects](https://github.com/sakaicontrib)  
