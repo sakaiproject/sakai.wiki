@@ -28,7 +28,7 @@ For Sakai technical administration discussions.
 ## [Slack channel for developers](https://apereo.slack.com/messages/sakaidevs/)  
 Sakai's "IRC" channel of sorts. Many Apereo and Sakai groups meet here for informal and informational chats on a daily basis.
 
-## [Complete list of all Sakai-related Apereo communication channels]  (https://confluence.sakaiproject.org/display/PMC/Sakai+email+lists)
+## [Complete list of all Sakai communication channels]  (https://confluence.sakaiproject.org/display/PMC/Sakai+email+lists)
 Sakai has many different sub-groups and is part of Apereo (see below).
 
 ## [Technical Documentation](https://github.com/sakaiproject/sakai/wiki/Technical-documentation)   
