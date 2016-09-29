@@ -4,7 +4,7 @@ Welcome to the sakai wiki!  This is a Work IN PROGRESS. Please see our [Confluen
 How to quickly start with Sakai
 
 [Issue Tracker](https://jira.sakaiproject.org)  
-NB: All our issues are tracked in Jira except for the Sakai Gradebook which is using [Github Issues]() . This is a trial and over time we plan either to consolidate all our issues to Github Issues or re-integrate Gradebook bug reports into Jira.
+NB: All our issues are tracked in Jira except for the Sakai Gradebook which is using [Github Issues](https://github.com/sakaiproject/sakai/issues?q=is%3Aissue+is%3Aopen+label%3AGradebookNG) . This is a trial and over time we plan either to consolidate all our issues to Github Issues or re-integrate Gradebook bug reports into Jira.
 
 [Download and Source Code](http://source.sakaiproject.org/release/)  
 How to download binaries or Sakai source code directly.
