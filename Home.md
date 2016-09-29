@@ -1,4 +1,4 @@
-# Welcome to the sakai wiki!  This is a Work IN PROGRESS. Please see our [Confluence wiki](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Release+Notes) for information on Sakai. 
+# Welcome to the sakai wiki!  This is a **WORK IN PROGRESS**. Please see our [Confluence wiki](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Release+Notes) for information on Sakai. 
 
 ## [Sakaiproject.org website](https://sakaiproject.org/)  
 For an overview of the Sakai project including functionality, the community, and leadership.
