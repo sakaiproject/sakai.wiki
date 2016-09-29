@@ -1,6 +1,6 @@
 ## [Fresh install of Sakai](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Install+Guides)
 
-## [Upgrades from non-community supported versions](https://confluence.sakaiproject.org/display/DOC/Sakai+11+upgrade+information)
+## [Upgrades from non-community supported (i.e. "older") versions](https://confluence.sakaiproject.org/display/DOC/Sakai+11+upgrade+information)
 
 ## [Customizing the Skin (code named Morpheus)](https://github.com/sakaiproject/sakai/blob/master/reference/README.md)
 
