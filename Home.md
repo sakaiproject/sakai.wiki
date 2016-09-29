@@ -12,6 +12,9 @@ How to download binaries or Sakai source code directly.
 [Contribute](https://github.com/sakaiproject/sakai/blob/master/CONTRIBUTING.md)  
 How to get involved.
 
+Non-technical contributions
+(placeholder)
+
 [Developer Forum](https://groups.google.com/a/apereo.org/forum/#!forum/sakai-dev)  
 Our largest and most active group. Intended for technical and software development discussions.
 To subscribe email sakai-dev+subscribe@apereo.org
