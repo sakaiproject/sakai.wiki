@@ -7,3 +7,7 @@
 ## Configuring Sakai
 Storage of documents, optimizing compile speeds, email setup, turning features on or off, etc.
 
+## Building new tools for Sakai
+
+## Using External Tools with Sakai
+
