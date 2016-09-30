@@ -1,0 +1,1 @@
+# List of test servers/instances of Sakai
