@@ -25,9 +25,9 @@ MariaDB connector tends not to work when paired with MySQL.
 For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard is .bash_profile. 
 For Windows typically in Control Panel -> System -> Advanced -> Environment variables.
 
-Set JAVA_HOME and MAVEN_HOME. 
+Set JAVA_HOME, MAVEN_HOME, and CATALINA_HOME (for Tomcat).
 
-Add JAVA_HOME/bin and MAVEN_HOME to PATH. 👍 
+Add JAVA_HOME/bin, MAVEN_HOME/bin, and CATALINA_HOME/bin to PATH. 
 
 Set MAVEN_OPTS. Feel free to allocate more memory to Maven, but not any less.
 
@@ -36,6 +36,7 @@ Set MAVEN_OPTS. Feel free to allocate more memory to Maven, but not any less.
 | ------------- |:-------------:| :-----:|
 | JAVA_HOME      |  export JAVA_HOME=path-to-java | JAVA_HOME=path-to-java |
 | MAVEN_HOME      |  export MAVEN_HOME=path-to-maven | MAVEN_HOME=path-to-maven |
+| CATALINA_HOME      |  export CATALINA_HOME=path-to-tomcat | CATALINA_HOME=path-to-tomcat |
 | PATH      | export PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin | ;C:\path-to-java\bin;C:\path-to-maven\bin |
 | MAVEN_OPTS | export MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' | MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' |
 
@@ -60,6 +61,7 @@ mysql> quit
 
 
 ## Tomcat Configuration
+Copy your MySQL jdbc connector into CATALINA_HOME/lib directory
 Setenv.sh
 sakai.properties
 MySQL jdbc connector
