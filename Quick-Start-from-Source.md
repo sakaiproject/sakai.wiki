@@ -106,6 +106,8 @@ start it up
 
 ## Test that your startup is successful
 check your startup
+logging in
+making a course site
 shut it down
 
 
