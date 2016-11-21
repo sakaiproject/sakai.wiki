@@ -26,10 +26,10 @@ For Windows typically in Control Panel -> System -> Advanced -> Environment vari
 
 Set JAVA_HOME and add JAVA_HOME/bin to PATH.
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Variable        | *Nix           | Mac  | Windows |
+| ------------- |:-------------:| -----:| -----:|
+| col 3 is      | right-aligned | $1600 | more |
+| col 2 is      | centered      |   $12 | less |
+| zebra stripes | are neat      |    $1 | same |
 
 
