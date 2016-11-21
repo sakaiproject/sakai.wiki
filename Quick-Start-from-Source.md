@@ -26,9 +26,9 @@ For Windows typically in Control Panel -> System -> Advanced -> Environment vari
 
 Set JAVA_HOME and add JAVA_HOME/bin to PATH. 👍 
 
-| Variable        | *Nix           | Mac  | Windows |
-| ------------- |:-------------:| :-----:| :-----:|
-| JAVA_HOME      | export JAVA_HOME=/usr/java/java-current | export JAVA_HOME=/usr/java/java-current | JAVA_HOME=C:\jdk1.8.0_31 |
-| PATH      | export PATH=$PATH:$JAVA_HOME/bin      |  export PATH=$PATH:$JAVA_HOME/bin | ;C:\jdk1.8.0_31\bin |
+| Variable        | *Nix/Mac  | Windows |
+| ------------- |:-------------:| :-----:|
+| JAVA_HOME      |  export JAVA_HOME=/usr/java/java-current | JAVA_HOME=C:\jdk1.8.0_31 |
+| PATH      | export PATH=$PATH:$JAVA_HOME/bin | ;C:\jdk1.8.0_31\bin |
 
 
