@@ -2,7 +2,7 @@
 
 
 ## Software prerequisites
-* Git
+* [Git](https://git-scm.com/)
 * [Apache Maven 3](https://maven.apache.org/)
 * [Java 1.8 (development kit to build from source)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * [Apache Tomcat 8](http://tomcat.apache.org/)
