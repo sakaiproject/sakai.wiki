@@ -37,7 +37,7 @@ Set MAVEN_OPTS. Feel free to allocate more memory to Maven, but not any less.
 | JAVA_HOME      |  export JAVA_HOME=path-to-java | JAVA_HOME=path-to-java |
 | MAVEN_HOME      |  export MAVEN_HOME=path-to-maven | MAVEN_HOME=path-to-maven |
 | CATALINA_HOME      |  export CATALINA_HOME=path-to-tomcat | CATALINA_HOME=path-to-tomcat |
-| PATH      | export PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin | ;C:\path-to-java\bin;C:\path-to-maven\bin |
+| PATH      | export PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin:$CATALINA_HOME/bin | ;C:\path-to-java\bin;C:\path-to-maven\bin;C:\path-to-tomcat\bin |
 | MAVEN_OPTS | export MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' | MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' |
 
 ## Database Configuration
