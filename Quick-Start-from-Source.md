@@ -18,6 +18,7 @@ Currently our [nightly 11 and 12 qa servers](http://nightly2.sakaiproject.org) a
 * MySQL 5.6.27
 * MySQL JDBC jar 5.0.8
 
+There is a [known issue with using a later Tomcat version](https://jira.sakaiproject.org/browse/SAK-31608).
 
-The nightlies are subject to continuous integration and are the servers that get the most QA attention, for these reasons, that would be a wise place to start. In addition, we have had known problems with more current versions of Tomcat, MySQL, Java, etc. Sometimes newer versions of these software introduce bugs. A current example we are experiencing is with Tomcat... example here.
+
 
