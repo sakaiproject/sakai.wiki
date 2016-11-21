@@ -65,7 +65,9 @@ Copy your MySQL jdbc connector into CATALINA_HOME/lib directory
 
 Create a directory CATALINA_HOME/sakai
 
-Create a text file called local.properties. This will contain your properties for Sakai. Alternatively you can name it sakai.properties. If both are in the same directory, local.properties takes precedence.
+Create a text file called local.properties. This will contain your properties for Sakai. Alternatively you can name it sakai.properties. If both are in the same directory, local.properties takes precedence. 
+
+Add these lines to your local.properties or sakai.properties file:
 
     username@javax.sql.BaseDataSource=sakaiuser   #whatever username you assigned in the database setup
     password@javax.sql.BaseDataSource=sakaipassword #whatever password you assigned to the sakaiuser in the database setup
@@ -74,8 +76,8 @@ Create a text file called local.properties. This will contain your properties fo
     vendor@org.sakaiproject.db.api.SqlService=mysql
     driverClassName@javax.sql.BaseDataSource=com.mysql.jdbc.Driver
     hibernate.dialect=org.hibernate.dialect.MySQL5InnoDBDialect
-    #whatever database name you created goes where **sakaidatabase** is in the following URI.
-    url@javax.sql.BaseDataSource=jdbc:mysql://127.0.0.1:3306/**sakaidatabase**?useUnicode=true&characterEncoding=UTF-8
+    #whatever database name you created goes where *sakaidatabase* is in the following URI.
+    url@javax.sql.BaseDataSource=jdbc:mysql://127.0.0.1:3306/*sakaidatabase*?useUnicode=true&characterEncoding=UTF-8
     validationQuery@javax.sql.BaseDataSource=select 1 from DUAL
     defaultTransactionIsolationString@javax.sql.BaseDataSource=TRANSACTION_READ_COMMITTED
 
