@@ -87,8 +87,6 @@ Add these lines to your local.properties or sakai.properties file:
     defaultTransactionIsolationString@javax.sql.BaseDataSource=TRANSACTION_READ_COMMITTED
 
 Modify CATALINA_HOME/conf/context.xml to improve startup speed.
-
-Edit the file conf/context.xml and add this JarScanFilter block to the context
     
     Within the <Context> label add 
     <JarScanner>
