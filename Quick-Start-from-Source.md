@@ -4,7 +4,7 @@
 ## Software prerequisites
 * Git
 * Maven 3
-* Java 1.8
+* Java 1.8 (development kit to build from source)
 * [Apache Tomcat 8](http://tomcat.apache.org/)
 * MySQL 5 (Sakai also works with Oracle)
 * MySQL JDBC jar (or Oracle connector jar as appropriate)
