@@ -38,7 +38,12 @@ Set MAVEN_OPTS. Feel free to allocate more memory to Maven, but not any less.
 | PATH      | export PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin | ;C:\path-to-java\bin;C:\path-to-maven\bin |
 | MAVEN_OPTS | export MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' | MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' |
 
+## Database Configuration
 
-
+## Tomcat Configuration
+Setenv.sh
+sakai.properties
+MySQL jdbc connector
+Context.xml
 
 
