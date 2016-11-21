@@ -25,7 +25,9 @@ For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard 
 For Windows typically in Control Panel -> System -> Advanced -> Environment variables.
 
 Set JAVA_HOME and MAVEN_HOME.
+
 Add JAVA_HOME/bin and MAVEN_HOME to PATH. 👍 
+
 
 | Variable        | *Nix/Mac  | Windows |
 | ------------- |:-------------:| :-----:|
