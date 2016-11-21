@@ -40,6 +40,24 @@ Set MAVEN_OPTS. Feel free to allocate more memory to Maven, but not any less.
 | MAVEN_OPTS | export MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' | MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' |
 
 ## Database Configuration
+Create a database to hold Sakai data. Use UTF8 and default collation.
+
+Give it any name you wish. Grant privileges to a user account. Give the user account any name you wish. In this example we will name the database, sakaidatabase and the user sakaiuser and the password sakaipassword.
+
+    mysql> create database sakaidatabase default character set utf8;
+    Query OK, 1 row affected (0.00 sec)
+
+    mysql> grant all on sakaidatabase.* to sakaiuser@'localhost' identified by 'sakaipassword';
+    Query OK, 0 rows affected (0.00 sec
+
+    mysql> grant all on sakaidatabase.* to sakaiuser@'127.0.0.1' identified by 'sakaipassword';
+    Query OK, 0 rows affected (0.00 sec)
+
+    mysql> flush privileges;
+    Query OK, 0 rows affected (0.00 sec)
+
+mysql> quit
+
 
 ## Tomcat Configuration
 Setenv.sh
