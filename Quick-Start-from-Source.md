@@ -1,7 +1,18 @@
 # Sakai 11 quick start source install
 
 ## Scope
-This tutorial is designed to get you up and running quickly compiling from source code and with a MySQL database. It does not include additional configurations you will need including adding an email server, to take advantage of the notification features of Sakai, file storage, by default files are stored in the database, but best practice is to store files on your file system, and locking down Sakai from a security perspective, and of course managing for scale and other integrations. There are all things you are likely to want to do for a production system. 
+This tutorial is designed to get you up and running quickly compiling from source code and with a MySQL database with a very basic OOTB (out of the box) Sakai. It does not include additional configurations you may need like:
+* Adding an email server, to take advantage of the notification features of Sakai
+* Configure logging
+* Customizing Sakai's skin
+* Reviewing the many options available in Sakai, documented in the default.sakai.properties file.
+* Setting file storage. By default files are stored in the database, but best practice is to store files on your file system.
+* Locking down Sakai from a security perspective
+* Integrating with your authentication system
+* Integrating with your Student Information System (SIS), if applicable
+* Scaling your system for production level requirements. 
+* Load balancing if using more than a single application server
+* And more.
 
 ## Software prerequisites
 * [Git](https://git-scm.com/)
@@ -111,8 +122,18 @@ set JAVA_OPTS=-server -Xmx1028m -XX:MaxMetaspaceSize=512m -Dorg.apache.jasper.co
 
 
 ## Compile Sakai Source code
-download
-set the branch you want
+    git clone https://github.com/sakaiproject/sakai.git
+    cd sakai && git checkout 11.2
+
+This will get you the latest community supported maintenance release, Sakai 11.2 . 
+
+First compile the master project.
+
+    cd master
+    mvn clean install
+
+Then compile and deploy Sakai to Tomcat
+
 compile one thing
 compile another thing
 
