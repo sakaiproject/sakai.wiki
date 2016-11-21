@@ -24,9 +24,11 @@ There is a [known issue with using a later Tomcat version](https://jira.sakaipro
 For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard is .bash_profile. 
 For Windows typically in Control Panel -> System -> Advanced -> Environment variables.
 
-Set JAVA_HOME and MAVEN_HOME.
+Set JAVA_HOME and MAVEN_HOME. 
 
 Add JAVA_HOME/bin and MAVEN_HOME to PATH. 👍 
+
+Set MAVEN_OPTS. Feel free to allocate more memory to Maven, but not any less.
 
 
 | Variable        | *Nix/Mac  | Windows |
@@ -34,6 +36,9 @@ Add JAVA_HOME/bin and MAVEN_HOME to PATH. 👍
 | JAVA_HOME      |  export JAVA_HOME=path-to-java | JAVA_HOME=path-to-java |
 | MAVEN_HOME      |  export MAVEN_HOME=path-to-maven | MAVEN_HOME=path-to-maven |
 | PATH      | export PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin | ;C:\path-to-java\bin;C:\path-to-maven\bin |
+| MAVEN_OPTS | export MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' | MAVEN_OPTS='-Xms512m -Xmx1024m -Djava.util.Arrays.useLegacyMergeSort=true' |
+
+
 
 
 
