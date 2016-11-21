@@ -76,8 +76,8 @@ Add these lines to your local.properties or sakai.properties file:
     vendor@org.sakaiproject.db.api.SqlService=mysql
     driverClassName@javax.sql.BaseDataSource=com.mysql.jdbc.Driver
     hibernate.dialect=org.hibernate.dialect.MySQL5InnoDBDialect
-    #whatever database name you created goes where *sakaidatabase* is in the following URI.
-    url@javax.sql.BaseDataSource=jdbc:mysql://127.0.0.1:3306/*sakaidatabase*?useUnicode=true&characterEncoding=UTF-8
+    #whatever database name you created goes where **sakaidatabase** is in the following URI.
+    url@javax.sql.BaseDataSource=jdbc:mysql://127.0.0.1:3306/**sakaidatabase**?useUnicode=true&characterEncoding=UTF-8
     validationQuery@javax.sql.BaseDataSource=select 1 from DUAL
     defaultTransactionIsolationString@javax.sql.BaseDataSource=TRANSACTION_READ_COMMITTED
 
