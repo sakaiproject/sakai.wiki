@@ -93,7 +93,11 @@ Modify CATALINA_HOME/conf/context.xml to improve startup speed.
         <JarScanFilter defaultPluggabilityScan="false" />
     </JarScanner>
 
+Modify CATALINA_HOME/conf/server.xml for international character support (Sakai is internationalized and has 20 languages available). Add URIEncoding to the Connector element. 
+    <Connector port="8080" URIEncoding="UTF-8"  ...
+
 Setenv.sh
+export JAVA_OPTS='-server -Xms512m -Xmx1024m -XX:PermSize=128m -XX:NewSize=192m -XX:MaxNewSize=384m -Djava.awt.headless=true -Dhttp.agent=Sakai -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Dsun.lang.ClassLoader.allowArraySyntax=true -Djava.util.Arrays.useLegacyMergeSort=true -Dsakai.demo=true'
 
 ## Compile Sakai Source code
 download
