@@ -24,12 +24,11 @@ There is a [known issue with using a later Tomcat version](https://jira.sakaipro
 For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard is .bash_profile. 
 For Windows typically in Control Panel -> System -> Advanced -> Environment variables.
 
-Set JAVA_HOME and add JAVA_HOME/bin to PATH.
+Set JAVA_HOME and add JAVA_HOME/bin to PATH. 👍 
 
 | Variable        | *Nix           | Mac  | Windows |
-| ------------- |:-------------:| -----:| -----:|
-| col 3 is      | right-aligned | $1600 | more |
-| col 2 is      | centered      |   $12 | less |
-| zebra stripes | are neat      |    $1 | same |
+| ------------- |:-------------:| :-----:| :-----:|
+| JAVA_HOME      | export JAVA_HOME=/usr/java/java-current | export JAVA_HOME=/usr/java/java-current | JAVA_HOME=C:\jdk1.8.0_31 |
+| PATH      | export PATH=$PATH:$JAVA_HOME/bin      |  export PATH=$PATH:$JAVA_HOME/bin | ;C:\jdk1.8.0_31\bin |
 
 
