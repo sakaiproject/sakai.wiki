@@ -30,7 +30,7 @@ Add JAVA_HOME/bin and MAVEN_HOME to PATH. 👍
 | Variable        | *Nix/Mac  | Windows |
 | ------------- |:-------------:| :-----:|
 | JAVA_HOME      |  export JAVA_HOME=path-to-java | JAVA_HOME=path-to-java |
-| MAVEN_HOME      |  export MAVEN_HOME=path-to-maven | JAVA_HOME=path-to-maven |
+| MAVEN_HOME      |  export MAVEN_HOME=path-to-maven | MAVEN_HOME=path-to-maven |
 | PATH      | export PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin | ;C:\path-to-java\bin;C:\path-to-maven\bin |
 
 
