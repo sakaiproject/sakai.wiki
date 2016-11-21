@@ -173,7 +173,7 @@ Expected Result: Sakai comes up!
 1. Log in as instructor with password sakai .
 2. Click on the "Site Waffle" in the upper right hand side and click "Create New Site"
 
-
+![Sakai Site Waffle](https://flic.kr/p/NeccnW)
 
 
 
