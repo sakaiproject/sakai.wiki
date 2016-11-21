@@ -69,6 +69,8 @@ Create a directory CATALINA_HOME/sakai
 Create a text file called local.properties. This will contain your properties for Sakai. Alternatively you can name it sakai.properties. If both are in the same directory, local.properties takes precedence. 
 
 Add these lines to your local.properties or sakai.properties file:
+    
+
     ## MySQL settings
     username@javax.sql.BaseDataSource=sakaiuser   #whatever username you assigned in the database setup
     password@javax.sql.BaseDataSource=sakaipassword #whatever password you assigned to the sakaiuser in the database setup
