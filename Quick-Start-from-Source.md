@@ -98,13 +98,16 @@ Edit the file conf/context.xml and add this JarScanFilter block to the context
 
 Setenv.sh
 
-## Get Sakai Source code
+## Compile Sakai Source code
 download
 set the branch you want
 compile one thing
 compile another thing
 
+## Start up Sakai
 start it up
+
+## Test that your startup is successful
 check your startup
 shut it down
 
