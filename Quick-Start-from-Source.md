@@ -2,6 +2,7 @@
 
 ## Scope
 This tutorial is designed to get you up and running quickly compiling from source code and with a MySQL database with a very basic OOTB (out of the box) Sakai. It does not include additional configurations you may need like:
+* Oracle database, if you use this instead of MySql. Oracle and MySQL are the supported databases
 * Adding an email server, to take advantage of the notification features of Sakai
 * Configure logging
 * Customizing Sakai's skin
@@ -19,8 +20,8 @@ This tutorial is designed to get you up and running quickly compiling from sourc
 * [Apache Maven 3](https://maven.apache.org/)
 * [Java 1.8 (development kit to build from source)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * [Apache Tomcat 8](http://tomcat.apache.org/)
-* [MySQL 5 (Sakai also works with Oracle)](http://www.mysql.com/)
-* [MySQL JDBC jar (or Oracle connector jar as appropriate)](https://dev.mysql.com/downloads/connector/j/)
+* [MySQL 5](http://www.mysql.com/)
+* [MySQL JDBC jar(https://dev.mysql.com/downloads/connector/j/)
 
 Important notes: For your first installation, keep it simple and use versions of these software packages as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). 
 
