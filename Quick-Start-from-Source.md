@@ -1,7 +1,7 @@
 # Sakai 11 quick start source install
 
 ## Scope
-This tutorial is designed to get you up and running quickly with a MySQL database. It does not include additional configurations you will need including adding an email server, to take advantage of the notification features of Sakai, file storage, by default files are stored in the database, but best practice is to store files on your file system, and locking down Sakai from a security perspective. There are all things you are likely to want to do for a production system. 
+This tutorial is designed to get you up and running quickly compiling from source code and with a MySQL database. It does not include additional configurations you will need including adding an email server, to take advantage of the notification features of Sakai, file storage, by default files are stored in the database, but best practice is to store files on your file system, and locking down Sakai from a security perspective. There are all things you are likely to want to do for a production system. 
 
 ## Software prerequisites
 * [Git](https://git-scm.com/)
