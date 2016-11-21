@@ -7,7 +7,7 @@
 * [Java 1.8 (development kit to build from source)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * [Apache Tomcat 8](http://tomcat.apache.org/)
 * [MySQL 5 (Sakai also works with Oracle)](http://www.mysql.com/)
-* MySQL JDBC jar (or Oracle connector jar as appropriate)
+* [MySQL JDBC jar (or Oracle connector jar as appropriate)](https://dev.mysql.com/downloads/connector/j/)
 
 Important notes: For your first installation, keep it simple and use versions of these software packages as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). 
 
@@ -19,6 +19,7 @@ Currently our [nightly 11 and 12 qa servers](http://nightly2.sakaiproject.org) a
 * MySQL JDBC jar 5.0.8
 
 There is a [known issue with using a later Tomcat version](https://jira.sakaiproject.org/browse/SAK-31608).
+MariaDB connector tends not to work when paired with MySQL. 
 
 ## Set Environment variables
 For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard is .bash_profile. 
