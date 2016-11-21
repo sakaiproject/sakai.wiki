@@ -20,5 +20,16 @@ Currently our [nightly 11 and 12 qa servers](http://nightly2.sakaiproject.org) a
 
 There is a [known issue with using a later Tomcat version](https://jira.sakaiproject.org/browse/SAK-31608).
 
+## Set Environment variables
+For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard is .bash_profile. 
+For Windows typically in Control Panel -> System -> Advanced -> Environment variables.
+
+Set JAVA_HOME and add JAVA_HOME/bin to PATH.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 
