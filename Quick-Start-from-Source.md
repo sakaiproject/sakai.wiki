@@ -9,5 +9,7 @@
 * MySQL 5 (Sakai also works with Oracle)
 * MySQL JDBC jar (or Oracle connector jar as appropriate)
 
-Important notes: For the first installation especially, to remove variables. It is recommended that to use as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). The nightlies are subject to continuous integration and are the servers that get the most QA attention, for these reasons, that would be a wise place to start. In addition, we have had known problems with more current versions of Tomcat, MySQL, Java, etc. Sometimes newer versions of these software introduce bugs. A current example we are experiencing is with Tomcat... example here.
+Important notes: For your first installation, keep it simple and use versions of these software packages as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). 
+
+The nightlies are subject to continuous integration and are the servers that get the most QA attention, for these reasons, that would be a wise place to start. In addition, we have had known problems with more current versions of Tomcat, MySQL, Java, etc. Sometimes newer versions of these software introduce bugs. A current example we are experiencing is with Tomcat... example here.
 
