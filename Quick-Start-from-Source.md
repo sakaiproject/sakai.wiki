@@ -132,19 +132,46 @@ First compile the master project.
     cd master
     mvn clean install
 
+Expected result: Build successful
+
 Then compile and deploy Sakai to Tomcat
 
-compile one thing
-compile another thing
+    cd ..
+    mvn clean install sakai:deploy -Dmaven.tomcat.home=$CATALINA_HOME -Djava.net.preferIPv4Stack=true -Dmaven.test.skip=true
+
+Expected result: Build successful
 
 ## Start up Sakai
-start it up
+Go to CATALINA_HOME/bin
+
+*nix/Mac
+./startup.sh
+
+Windows
+startup.bat
 
 ## Test that your startup is successful
-check your startup
-logging in
-making a course site
-shut it down
+Go to CATALINA_HOME/logs
+
+Check the catalina.out log. As the system is starting up, it will be logging messages. Notice if there are any errors.
+
+Expected Result: system started up in xxxxx seconds
+
+If system startup is successful, go to your browser and use
+http://localhost:8080
+
+Expected Result: Apache Tomcat page. Tomcat is running
+
+Try
+http://localhost:8080/portal
+
+Expected Result: Sakai comes up!
+
+## Making your first course site in Sakai
+
+1. Log in as instructor with password sakai .
+2. Click on the "Site Waffle" in the upper right hand side and click "Create New Site"
+
 
 
 
