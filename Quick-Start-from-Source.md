@@ -6,7 +6,7 @@
 * [Apache Maven 3](https://maven.apache.org/)
 * [Java 1.8 (development kit to build from source)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * [Apache Tomcat 8](http://tomcat.apache.org/)
-* MySQL 5 (Sakai also works with Oracle)
+* [MySQL 5 (Sakai also works with Oracle)](http://www.mysql.com/)
 * MySQL JDBC jar (or Oracle connector jar as appropriate)
 
 Important notes: For your first installation, keep it simple and use versions of these software packages as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). 
