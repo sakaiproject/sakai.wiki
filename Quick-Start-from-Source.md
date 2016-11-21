@@ -89,6 +89,7 @@ Add these lines to your local.properties or sakai.properties file:
 Modify CATALINA_HOME/conf/context.xml to improve startup speed.
 
 Edit the file conf/context.xml and add this JarScanFilter block to the context
+    
     Within the \<Context\> label add 
     \<JarScanner\>
         \<JarScanFilter defaultPluggabilityScan="false" /\>
