@@ -67,7 +67,8 @@ Copy your MySQL jdbc connector into CATALINA_HOME/lib directory
 
 Create a directory CATALINA_HOME/sakai
 
-Create a text file called local.properties. This will contain your properties for Sakai. Alternatively you can name it sakai.properties. If both are in the same directory, local.properties takes precedence. 
+In CATALINA_HOME/sakai create an empty local.properties or a sakai.properties file. 
+local.properties and sakai.properties serve the same purpose. local.properties takes precedence over sakai.properties if they both exist.
 
 Add these lines to your local.properties or sakai.properties file:
     
@@ -85,10 +86,28 @@ Add these lines to your local.properties or sakai.properties file:
     validationQuery@javax.sql.BaseDataSource=select 1 from DUAL
     defaultTransactionIsolationString@javax.sql.BaseDataSource=TRANSACTION_READ_COMMITTED
 
+Modify CATALINA_HOME/conf/context.xml to improve startup speed.
+
+Edit the file conf/context.xml and add this JarScanFilter block to the context
+    <Context>
+        <JarScanner>
+            <JarScanFilter defaultPluggabilityScan="false" />
+        </JarScanner>
+    </Context>
+
 
 Setenv.sh
 
-MySQL jdbc connector
-Context.xml
+## Get Sakai Source code
+download
+set the branch you want
+compile one thing
+compile another thing
+
+start it up
+check your startup
+shut it down
+
+
 
 
