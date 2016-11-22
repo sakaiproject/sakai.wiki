@@ -198,6 +198,9 @@ Expected Result: Sakai comes up!
 
 10. Go and play! Play around with the different tools and options. A comprehensive up-to-date help system is available wherever you see the question mark.
 
+![Sakai Help](https://c8.staticflickr.com/6/5701/31062119711_81135366e5_m.jpg)
+
+
 11. If you have questions our Community email lists are a great place to start. You can search archives on the web or subscribe. The two most popular are sakai-user for questions on using Sakai and sakai-dev for technical questions. There is also a sakai-production list for questions on configuring Sakai for real-world use. [See our complete list of communication options](https://confluence.sakaiproject.org/display/PMC/Sakai+email+lists). We are still working on organizing our documentation because there is a lot of it!
 
 12. Sakai is an Apereo project. [The Apereo Foundation](http://apereo.org) is a non-profit that depends upon institutional and individual memberships to be sustainable. 
