@@ -175,9 +175,35 @@ Expected Result: Sakai comes up!
 ## Making your first course site in Sakai
 
 1. Log in as instructor with password sakai .
+
+2. You will be presented with a brief tutorial. If this is your first time using Sakai, it is probably worth going through. It will take just a few minutes. It's a brief tutorial, not comprehensive.
+
 2. Click on the "Site Waffle" in the upper right hand side and click "Create New Site"
 
 ![Sakai Site Waffle](https://c5.staticflickr.com/6/5746/30341710284_dfb5301700.jpg)
+
+3. Choose "course site" for Academic term "Spring 2016" on the Create Site screen.
+
+4. Pick any course section. Click continue.
+
+5. Optional entries for Description and Short Description and choosing a language for the site. 
+
+6. Choose tools to include in your site. You might want to start with Announcements, Assignments, Calendar, Forums, Gradebook, Lessons, Resources and Test & Quizzes. They are among the most popular. Click continue. 
+
+7. The default is to publish your site, which means that students can see it. It's very common to choose "Leave as Draft" so that you can configure your site for the students before displaying it to them. The rest of the default access settings are the most common and for now you might not want to change them. Click Continue.
+
+8. Next page is the confirmation page. If you are happy with your settings, click "Create Site".
+
+9. There are several options to navigate to your site. If you don't find those options you can always go back to the Site Waffle. If you do that you may notice a star next to the site name. Click the star to highlight it. See what happens.
+
+10. Go and play! Play around with the different tools and options. A comprehensive up-to-date help system is available wherever you see the question mark.
+
+11. If you have questions our Community email lists are a great place to start. You can search archives on the web or subscribe. The two most popular are sakai-user for questions on using Sakai and sakai-dev for technical questions. There is also a sakai-production list for questions on configuring Sakai for real-world use. [See our complete list of communication options](https://confluence.sakaiproject.org/display/PMC/Sakai+email+lists). We are still working on organizing our documentation because there is a lot of it!
+
+12. Sakai is an Apereo project. [The Apereo Foundation](http://apereo.org) is a non-profit that depends upon institutional and individual memberships to be sustainable. 
+
+
+
 
 
 
