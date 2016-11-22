@@ -148,9 +148,11 @@ Expected result: Build successful
 Go to CATALINA_HOME/bin
 
 *nix/Mac
+
 ./startup.sh
 
 Windows
+
 startup.bat
 
 ## Test that your startup is successful
