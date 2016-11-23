@@ -186,6 +186,8 @@ Expected Result: Sakai comes up!
 
 4. Pick any course section. Click continue.
 
+![Course sections](https://c5.staticflickr.com/6/5760/30373606964_d7ca2c5ec0_m.jpg)
+
 5. Optional entries for Description and Short Description and choosing a language for the site. 
 
 6. Choose tools to include in your site. You might want to start with Announcements, Assignments, Calendar, Forums, Gradebook, Lessons, Resources and Test & Quizzes. They are among the most popular. Click continue. 
