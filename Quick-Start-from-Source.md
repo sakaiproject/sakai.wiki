@@ -174,7 +174,7 @@ Expected Result: Sakai comes up!
 
 ## Making your first course site in Sakai
 
-1. Log in as instructor with password sakai .
+1. Log in as instructor with password sakai .  This works only if you included the -Dsaka.demo=true in your JAVA_OPTS.
 
 2. You will be presented with a brief tutorial. If this is your first time using Sakai, it is probably worth going through. It will take just a few minutes. It's a brief tutorial, not comprehensive.
 
