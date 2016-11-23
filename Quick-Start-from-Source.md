@@ -39,7 +39,7 @@ MariaDB connector tends not to work when paired with MySQL.
 For *NIX one typically modifies a startup file like ~/.bash_login. Mac standard is .bash_profile. 
 For Windows typically in Control Panel -> System -> Advanced -> Environment variables.
 
-Set JAVA_HOME, MAVEN_HOME, and CATALINA_HOME (for Tomcat).
+Set JAVA_HOME, MAVEN_HOME, and CATALINA_HOME (i.e Catalina is used for Tomcat settings and logs).
 
 Add JAVA_HOME/bin, MAVEN_HOME/bin, and CATALINA_HOME/bin to PATH. 
 
