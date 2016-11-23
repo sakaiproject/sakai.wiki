@@ -198,7 +198,7 @@ Expected Result: Sakai comes up!
 
 9. There are several options to navigate to your site. If you don't find those options you can always go back to the Site Waffle. If you do that you may notice a star next to the site name. Click the star to highlight it. See what happens.
 
-![Star your site to have it show on the top menu bar](https://c1.staticflickr.com/6/5329/30827608360_36bb21d0c0_m.jpg)
+![Star your site to have it show on the top menu bar](https://c7.staticflickr.com/6/5558/31159123446_313c3476b4_m.jpg)
 
 
 10. Go and play! Play around with the different tools and options. A comprehensive up-to-date help system is available wherever you see the question mark.
