@@ -3,7 +3,7 @@
 ## [Sakaiproject.org website](https://sakaiproject.org/)  
 For an overview of the Sakai project including functionality, the community, and leadership.
 
-## [Get Started](https://github.com/unicorn.png)  
+## [Get Started](https://github.com/sakaiproject/sakai/wiki/Quick-Start-from-Source)  
 How to quickly start with Sakai
 
 ## [Issue Tracker](https://jira.sakaiproject.org)  
