@@ -71,7 +71,7 @@ Give it any name you wish. Grant privileges to a user account. Give the user acc
     mysql> flush privileges;
     Query OK, 0 rows affected (0.00 sec)
 
-mysql> quit
+    mysql> quit
 
 
 ## Tomcat Configuration
@@ -117,11 +117,11 @@ Note: the sakai.demo parameter is optional. It is included in this example becau
 
 *nix/Mac
 
-export JAVA_OPTS='-server -Xms512m -Xmx1024m -XX:PermSize=128m -XX:NewSize=192m -XX:MaxNewSize=384m -Djava.awt.headless=true -Dhttp.agent=Sakai -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Dsun.lang.ClassLoader.allowArraySyntax=true -Djava.util.Arrays.useLegacyMergeSort=true -Dsakai.demo=true'
+    export JAVA_OPTS='-server -Xms512m -Xmx1024m -XX:PermSize=128m -XX:NewSize=192m -XX:MaxNewSize=384m -Djava.awt.headless=true -Dhttp.agent=Sakai -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Dsun.lang.ClassLoader.allowArraySyntax=true -Djava.util.Arrays.useLegacyMergeSort=true -Dsakai.demo=true'
 
 Windows
 
-set JAVA_OPTS=-server -Xmx1028m -XX:MaxMetaspaceSize=512m -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Djava.awt.headless=true -Dcom.sun.management.jmxremote -Dsakai.demo=true
+    set JAVA_OPTS=-server -Xmx1028m -XX:MaxMetaspaceSize=512m -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Djava.awt.headless=true -Dcom.sun.management.jmxremote -Dsakai.demo=true
 
 
 ## Compile Sakai Source code
@@ -149,11 +149,11 @@ Go to CATALINA_HOME/bin
 
 *nix/Mac
 
-./startup.sh
+    ./startup.sh
 
 Windows
 
-startup.bat
+    startup.bat
 
 ## Test that your startup is successful
 Go to CATALINA_HOME/logs
@@ -162,12 +162,12 @@ Check the catalina.out log. As the system is starting up, it will be logging mes
 
 Expected Result: system started up in xxxxx seconds
 
-If system startup is successful, go to your browser and use
+If system startup is successful, go to your browser and visit
 http://localhost:8080
 
 Expected Result: Apache Tomcat page. Tomcat is running
 
-Try
+Then visit
 http://localhost:8080/portal
 
 Expected Result: Sakai comes up!
