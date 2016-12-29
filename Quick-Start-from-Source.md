@@ -82,10 +82,10 @@ Give it any name you wish. Grant privileges to a user account. Give the user acc
 3. In CATALINA_HOME/sakai create an empty local.properties or a sakai.properties file. 
 local.properties and sakai.properties serve the same purpose. local.properties takes precedence over sakai.properties if they both exist.
 
-    Add these lines to your local.properties or sakai.properties file:
+>    Add these lines to your local.properties or sakai.properties file:
     
 
-    ## MySQL settings
+>    ## MySQL settings
     username@javax.sql.BaseDataSource=sakaiuser   #whatever username you assigned in the database setup
     password@javax.sql.BaseDataSource=sakaipassword #whatever password you assigned to the sakaiuser in the database setup
     
