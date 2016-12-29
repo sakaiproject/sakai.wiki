@@ -75,11 +75,11 @@ Give it any name you wish. Grant privileges to a user account. Give the user acc
 
 
 ## Tomcat Configuration
-Copy your MySQL jdbc connector into CATALINA_HOME/lib directory
+1. Copy your MySQL jdbc connector into CATALINA_HOME/lib directory
 
-Create a directory CATALINA_HOME/sakai
+2. Create a directory CATALINA_HOME/sakai
 
-In CATALINA_HOME/sakai create an empty local.properties or a sakai.properties file. 
+3. In CATALINA_HOME/sakai create an empty local.properties or a sakai.properties file. 
 local.properties and sakai.properties serve the same purpose. local.properties takes precedence over sakai.properties if they both exist.
 
 Add these lines to your local.properties or sakai.properties file:
@@ -98,20 +98,20 @@ Add these lines to your local.properties or sakai.properties file:
     validationQuery@javax.sql.BaseDataSource=select 1 from DUAL
     defaultTransactionIsolationString@javax.sql.BaseDataSource=TRANSACTION_READ_COMMITTED
 
-Modify CATALINA_HOME/conf/context.xml to improve startup speed.
+4. Modify CATALINA_HOME/conf/context.xml to improve startup speed.
     
     Within the <Context> label add 
     <JarScanner>
         <JarScanFilter defaultPluggabilityScan="false" />
     </JarScanner>
 
-Modify CATALINA_HOME/conf/server.xml for international character support (Sakai is internationalized and has 20 languages available). Add URIEncoding to the Connector element. 
+5. Modify CATALINA_HOME/conf/server.xml for international character support (Sakai is internationalized and has 20 languages available). Add URIEncoding to the Connector element. 
     <Connector port="8080" URIEncoding="UTF-8"  ...
 
-Create an executable setenv.sh file in the CATALINA_HOME/bin directory for *nix/Mac.
+6. Create an executable setenv.sh file in the CATALINA_HOME/bin directory for *nix/Mac.
 Create an executable setenv.bat file in the CATALINA_HOME/bin directory for Windows.
 
-Add JAVA_OPTS to the setenv file. 
+7. Add JAVA_OPTS to the setenv file. 
 
 Note: the sakai.demo parameter is optional. It is included in this example because it creates a set of default accounts including instructors, students, and rosters, making it easy to set up new course sites, useful for testing.
 
