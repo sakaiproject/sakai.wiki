@@ -85,7 +85,7 @@ local.properties and sakai.properties serve the same purpose. local.properties t
 >    Add these lines to your local.properties or sakai.properties file:
     
 
->    ## MySQL settings
+    ## MySQL settings
     username@javax.sql.BaseDataSource=sakaiuser   #whatever username you assigned in the database setup
     password@javax.sql.BaseDataSource=sakaipassword #whatever password you assigned to the sakaiuser in the database setup
     
@@ -100,7 +100,7 @@ local.properties and sakai.properties serve the same purpose. local.properties t
 
 4. Modify CATALINA_HOME/conf/context.xml to improve startup speed.
     
-   Within the <Context> label add 
+>   Within the <Context> label add 
 
     <JarScanner>
         <JarScanFilter defaultPluggabilityScan="false" />
