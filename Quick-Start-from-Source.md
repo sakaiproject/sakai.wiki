@@ -100,7 +100,7 @@ local.properties and sakai.properties serve the same purpose. local.properties t
 
 4. Modify CATALINA_HOME/conf/context.xml to improve startup speed.
     
->   Within the <Context> label add 
+>   Within the `<Context>` label add 
 
     <JarScanner>
         <JarScanFilter defaultPluggabilityScan="false" />
