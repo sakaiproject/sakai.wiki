@@ -82,7 +82,7 @@ Give it any name you wish. Grant privileges to a user account. Give the user acc
 3. In CATALINA_HOME/sakai create an empty local.properties or a sakai.properties file. 
 local.properties and sakai.properties serve the same purpose. local.properties takes precedence over sakai.properties if they both exist.
 
-Add these lines to your local.properties or sakai.properties file:
+    Add these lines to your local.properties or sakai.properties file:
     
 
     ## MySQL settings
@@ -100,7 +100,7 @@ Add these lines to your local.properties or sakai.properties file:
 
 4. Modify CATALINA_HOME/conf/context.xml to improve startup speed.
     
-    Within the <Context> label add 
+   Within the <Context> label add 
 
     <JarScanner>
         <JarScanFilter defaultPluggabilityScan="false" />
