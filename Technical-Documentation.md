@@ -5,7 +5,7 @@
 ## [Link to conversation scripts for upgrading the database between versions](https://github.com/sakaiproject/sakai/tree/master/reference/docs/conversion)
 
 
-## [Customizing the Skin (code named Morpheus)](https://github.com/sakaiproject/sakai/blob/master/reference/README.md)
+## [Customizing the Skin (code named Morpheus)](https://github.com/sakaiproject/sakai/blob/master/library/README.md)
 
 ## Configuring Sakai
 Storage of documents, optimizing compile speeds, email setup, turning features on or off, etc.
