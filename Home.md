@@ -15,8 +15,8 @@ How to download binaries or Sakai source code directly.
 ## [Contribute](https://github.com/sakaiproject/sakai/blob/master/CONTRIBUTING.md)  
 How to get involved.
 
-## Non-technical contributions
-(placeholder)
+## [Non-technical contributions](https://github.com/sakaiproject/sakai/wiki/Non-Technical-documentation)  
+Being updated and moved from Confluence (our current wiki) to Github.
 
 ## [Developer Forum](https://groups.google.com/a/apereo.org/forum/#!forum/sakai-dev)  
 Our largest and most active group. Intended for technical and software development discussions.
@@ -32,10 +32,10 @@ Sakai's "IRC" channel of sorts. Many Apereo and Sakai groups meet here for infor
 Sakai has many different sub-groups and is part of Apereo (see below).
 
 ## [Technical Documentation](https://github.com/sakaiproject/sakai/wiki/Technical-documentation)   
-Being moved from Confluence (our current wiki) to Github.
+Being updated and moved from Confluence (our current wiki) to Github.
 
 ## [Release Documentation](https://github.com/sakaiproject/sakai/wiki/Release-Documentation)   
-Being moved from Confluence (our current wiki) to Github.
+Being updated and moved from Confluence (our current wiki) to Github.
 
 ## [Contrib Projects](https://github.com/sakaicontrib)  
 Contrib Tools are Sakai-specific tools and innovations developed and tested by community members and then released for others to use outside of the packaged core Sakai release. These tools offer unique functionality or alternatives to augment Sakai's capabilities. They are managed by sub-groups in the community who choose to do so, and are not part of Sakai OOTB (out of the box) and are not supported by the broader community necessarily.  
