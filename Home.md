@@ -34,6 +34,9 @@ Sakai has many different sub-groups and is part of Apereo (see below).
 ## [Technical Documentation](https://github.com/sakaiproject/sakai/wiki/Technical-documentation)   
 Being moved from Confluence (our current wiki) to Github.
 
+## [Release Documentation](https://github.com/sakaiproject/sakai/wiki/Release-Documentation)   
+Being moved from Confluence (our current wiki) to Github.
+
 ## [Contrib Projects](https://github.com/sakaicontrib)  
 Contrib Tools are Sakai-specific tools and innovations developed and tested by community members and then released for others to use outside of the packaged core Sakai release. These tools offer unique functionality or alternatives to augment Sakai's capabilities. They are managed by sub-groups in the community who choose to do so, and are not part of Sakai OOTB (out of the box) and are not supported by the broader community necessarily.  
 
