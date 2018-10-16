@@ -1,4 +1,4 @@
-# Sakai 11 quick start source install
+# Sakai quick start source install
 
 ## Scope
 This tutorial is designed to get you up and running quickly compiling from source code and with a MySQL database with a very basic OOTB (out of the box) Sakai. It does not include additional configurations you may need like:
@@ -19,20 +19,20 @@ This tutorial is designed to get you up and running quickly compiling from sourc
 * [Git](https://git-scm.com/)
 * [Apache Maven 3](https://maven.apache.org/)
 * [Java 1.8 (development kit to build from source)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
-* [Apache Tomcat 8](http://tomcat.apache.org/)
+* [Apache Tomcat 8](http://tomcat.apache.org/) (for Sakai 11 and 12)
+* [Apache Tomcat 9](http://tomcat.apache.org/) (for Sakai 19)
 * [MySQL 5](http://www.mysql.com/)
 * [MySQL JDBC jar](https://dev.mysql.com/downloads/connector/j/)
 
 Important notes: For your first installation, keep it simple and use versions of these software packages as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). 
 
-Currently our [nightly 11 and 12 qa servers](http://nightly2.sakaiproject.org) are using:
-* Maven 3.2.3
-* Java 1.8.0_77
-* Tomcat 8.0.32
-* MySQL 5.6.27
-* MySQL JDBC jar 5.0.8
+Technical environment for [nightlies](http://nightly2.sakaiproject.org):
+* (Common) Java 1.8.0_171, maven-3-2.5 (though maven-3.3.9 should also work), and either mysql 5.6.39 or Oracle SE One 12.1.0.2.v11 (12C)
+* (10) Apache Tomcat 7.0.84
+* (11, 12) Apache Tomcat 8.5.31
+* (19) Apache Tomcat 9.0.8
 
-There is a [known issue with using a later Tomcat version](https://jira.sakaiproject.org/browse/SAK-31608).
+There is a [known issue with versions of Sakai 11 before 11.4 when using a version of Tomcat later than 8.0.34](https://jira.sakaiproject.org/browse/SAK-31608). 
 MariaDB connector tends not to work when paired with MySQL. 
 
 ## Set Environment variables
