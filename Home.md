@@ -1,7 +1,7 @@
 # Welcome to the sakai wiki!  This is a **WORK IN PROGRESS**. Please see our [Confluence wiki](https://confluence.sakaiproject.org/display/DOC/Sakai+11+Release+Notes) for information on Sakai. 
 
-## [Sakaiproject.org website](https://sakaiproject.org/)  
-For an overview of the Sakai project including functionality, the community, and leadership.
+## [SakaiLMS.org website](https://www.sakailms.org/)  
+For an overview of Sakai including functionality, the community, and leadership.
 
 ## [Get Started](https://github.com/sakaiproject/sakai/wiki/Quick-Start-from-Source)  
 How to quickly start with Sakai
@@ -28,7 +28,7 @@ For Sakai technical administration discussions.
 ## [Slack channel for developers](https://apereo.slack.com/messages/sakaidevs/)  
 Sakai's "IRC" channel of sorts. Many Apereo and Sakai groups meet here for informal and informational chats on a daily basis.
 
-## [Complete list of all Sakai communication channels]  (https://confluence.sakaiproject.org/display/PMC/Sakai+email+lists)
+## [Complete list of all 11 Sakai communication channels]  (https://groups.google.com/a/apereo.org/forum/#!forumsearch/sakai)
 Sakai has many different sub-groups and is part of Apereo (see below).
 
 ## [Technical Documentation](https://github.com/sakaiproject/sakai/wiki/Technical-documentation)   
