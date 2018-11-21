@@ -28,8 +28,7 @@ For Sakai technical administration discussions.
 ## [Slack channel for developers](https://apereo.slack.com/messages/sakaidevs/)  
 Sakai's "IRC" channel of sorts. Many Apereo and Sakai groups meet here for informal and informational chats on a daily basis.
 
-## [Complete List of all 11 Sakai communication channels(https://groups.google.com/a/apereo.org/forum/#!forumsearch/sakai)]
-Sakai has many different sub-groups and is part of Apereo (see below).
+## [Complete List of all 11 Sakai communication channels](https://groups.google.com/a/apereo.org/forum/#!forumsearch/sakai) Sakai has many different sub-groups and is a part of Apereo (see below).
 
 ## [Technical Documentation](https://github.com/sakaiproject/sakai/wiki/Technical-documentation)   
 Being updated and moved from Confluence (our current wiki) to Github.
@@ -41,9 +40,9 @@ Being updated and moved from Confluence (our current wiki) to Github.
 Contrib Tools are Sakai-specific tools and innovations developed and tested by community members and then released for others to use outside of the packaged core Sakai release. These tools offer unique functionality or alternatives to augment Sakai's capabilities. They are managed by sub-groups in the community who choose to do so, and are not part of Sakai OOTB (out of the box) and are not supported by the broader community necessarily.  
 
 ## [Apereo Projects](https://www.apereo.org/content/projects-communities)  
-Sakai is one of many projects overseen and supported by the non-profit, 100% Open, Apereo Foundation.
+Sakai software is one of many open-source software efforts overseen and supported by the non-profit Apereo Foundation.
 
 ## [About the Apereo Foundation](https://www.apereo.org/)  
-Sakai's parent organization, which provides licensing management, infrastructure, and community coordination.
+Apereo is Sakai's parent organization, which provides licensing management, infrastructure, and community coordination.
 
 
