@@ -102,7 +102,16 @@ local.properties and sakai.properties serve the same purpose. local.properties t
 4. Modify CATALINA_HOME/conf/context.xml to improve startup speed.
     
 
->   Within the `<Context>` label add 
+>   Within the `<Context>` label add one of the following, depending which version of Sakai you're working on.
+
+For Sakai 19 and later:
+
+<JarScanner>
+        <!-- This is to speedup startup so that tomcat doesn't scan as much -->
+        <JarScanFilter defaultPluggabilityScan="false" defaultTldScan="false" tldScan="jsf2-widgets-*.jar,javax.faces-*.jar,jsf-impl-*.jar,jsf-widgets-*.jar,myfaces-impl-*.jar,pluto-taglib-*.jar,sakai-sections-app-util-*.jar,spring-webmvc-*.jar,standard-*.jar,tomahawk*.jar,tomahawk-*.jar"/>
+    </JarScanner>
+
+For Sakai 12 and earlier:
 
        <JarScanner>
         <!-- This is to speedup startup so that tomcat doesn't scan as much -->
