@@ -27,7 +27,7 @@ This tutorial is designed to get you up and running quickly compiling from sourc
 Important notes: For your first installation, keep it simple and use versions of these software packages as close as possible to the version used to build our [nightly qa servers](http://nightly2.sakaiproject.org). 
 
 Technical environment for [nightlies](http://nightly2.sakaiproject.org):
-* (Common) Java 1.8.0_171, maven-3-2.5 (though maven-3.3.9 should also work), and either mysql 5.6.39 or Oracle SE One 12.1.0.2.v11 (12C)
+* (Common) Java 1.8.0_171, maven-3.6.1 (though maven-3.3.9 should also work), and either mysql 5.6.39 or Oracle SE One 12.1.0.2.v11 (12C)
 * (10) Apache Tomcat 7.0.84
 * (11, 12) Apache Tomcat 8.5.31
 * (19) Apache Tomcat 9.0.8
