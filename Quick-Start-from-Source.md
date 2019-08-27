@@ -85,8 +85,10 @@ local.properties and sakai.properties serve the same purpose. local.properties t
     
 
     ## MySQL settings
-    username@javax.sql.BaseDataSource=sakaiuser   #whatever username you assigned in the database setup
-    password@javax.sql.BaseDataSource=sakaipassword #whatever password you assigned to the sakaiuser in the database setup
+    # Replace by whatever username you assigned in the database setup
+    username@javax.sql.BaseDataSource=sakaiuser
+    # Replace by whatever password you assigned to the sakaiuser in the database setup
+    password@javax.sql.BaseDataSource=sakaipassword
     
     # use your sakaidatabase name in the URI that starts url@javax.sql.BaseDataSource= , below.
 
