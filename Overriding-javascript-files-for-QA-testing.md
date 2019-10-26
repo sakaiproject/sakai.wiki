@@ -20,5 +20,6 @@ To change the timeout for Autosave, search for `autosave` and change the delay f
 
 Remember when you're done testing disable the local overrides checkbox or delete the files.
 
+See for more information:
+https://developers.google.com/web/updates/2018/01/devtools#overrides
 
-https://stackoverflow.com/a/49244113/3708872
