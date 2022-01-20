@@ -3,6 +3,10 @@
 ## [SakaiLMS.org website](https://www.sakailms.org/)  
 For an overview of Sakai including functionality, the community, and leadership.
 
+## [Welcome to the Community](https://github.com/Sakai-Wiki/sakai-wiki.github.io/blob/master/README.md)  (under construction)  
+This page describes how you can join our mailing lists, attend our meetings, use our bug tracker, and even
+get started participating in helping us test, document, fix or improve Sakai.
+
 ## [Issue Tracker](https://jira.sakaiproject.org)  
 All our issues are tracked in Jira.
 
