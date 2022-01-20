@@ -3,9 +3,6 @@
 ## [SakaiLMS.org website](https://www.sakailms.org/)  
 For an overview of Sakai including functionality, the community, and leadership.
 
-## [Get Started](https://github.com/sakaiproject/sakai/wiki/Quick-Start-from-Source)  
-How to quickly start with Sakai
-
 ## [Issue Tracker](https://jira.sakaiproject.org)  
 All our issues are tracked in Jira.
 
@@ -17,6 +14,9 @@ How to get involved.
 
 ## [Non-technical contributions](https://github.com/sakaiproject/sakai/wiki/Non-Technical-documentation)  
 Being updated and moved from Confluence (our current wiki) to Github.
+
+## [Get Started from Source](https://github.com/sakaiproject/sakai/wiki/Quick-Start-from-Source)  
+How to quickly start with Sakai
 
 ## [Developer Forum](https://groups.google.com/a/apereo.org/forum/#!forum/sakai-dev)  
 Our largest and most active group. Intended for technical and software development discussions.
