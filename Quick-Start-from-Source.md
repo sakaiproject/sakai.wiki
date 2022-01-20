@@ -7,7 +7,7 @@ This tutorial is designed to get you up and running quickly compiling from sourc
 * Configure logging
 * Customizing Sakai's skin
 * Reviewing the many options available in Sakai, documented in the default.sakai.properties file.
-* Setting file storage. By default files are stored in the database, but best practice is to store files on your file system.
+* Setting file storage. By default, files are stored in the database, but best practice is to store files on your file system.
 * Locking down Sakai from a security perspective
 * Integrating with your authentication system
 * Integrating with your Student Information System (SIS), if applicable
