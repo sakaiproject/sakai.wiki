@@ -1,1 +1,1 @@
-end
+All test servers are listed on [Sakai Nightly](https://nightly2.sakaiproject.org/)
